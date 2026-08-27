@@ -1,0 +1,83 @@
+{
+    "reservoir": {
+        "vol_nom_m3": 11330000,
+        "vol_min_fraction": 0.1942,
+        "vol_mid_fraction": 0.5137,
+        "vol_max_m3": 13530000
+    },
+
+    "demand": {
+        "city_demand_fraction": 0.5,
+        "reference_population": 3849641,
+        "reference_use_rate": {
+            "value": 4.6,
+            "unit": "m3/s"
+        },
+        "ecological_flow": {
+            "value": 4.35,
+            "unit": "m3/s"
+        },
+        "regular_hydropower_flow": {
+            "value": 0,
+            "unit": "m3/s"
+        },
+        "minimum_hydropower_flow": {
+            "value": 0,
+            "unit": "m3/s"
+        }
+    },
+
+    "extra_outflow": {
+        "start_year": 2024,
+        "end_year": 2080,
+        "flow": {
+            "value": 0.6,
+            "unit": "m3/s"
+        }
+    },
+
+    "extra_inflow": {
+        "start_year": 2005,
+        "end_year": 2080,
+        "slow_flow": {
+            "value": 3.0,
+            "unit": "m3/s"
+        },
+        "fast_flow": {
+            "value": 6.0,
+            "unit": "m3/s"
+        }
+    },
+
+    "operation": {
+        "nominal_outflow_days": 2,
+        "maximum_outflow_days": 1,
+        "emergency_threshold_fraction": 0.95
+    },
+
+    "input_data": {
+        "population": "raw_data/proj_AMVA_1938-2074.csv",
+
+        "scenarios": {
+            "historical": {
+                "land_use_2024": "raw_data/lafe/r24_res_day_1997-2023.csv",
+                "land_use_2074": "raw_data/lafe/r74_res_day_1997-2023.csv"
+            },
+
+            "reference": {
+                "land_use_2024": "raw_data/lafe/r24_res_day_2024-2074.csv",
+                "land_use_2074": "raw_data/lafe/r74_res_day_2024-2074.csv"
+            },
+
+            "moderate": {
+                "land_use_2024": "raw_data/lafe/m24_res_day_2024-2074.csv",
+                "land_use_2074": "raw_data/lafe/m74_res_day_2024-2074.csv"
+            },
+
+            "extreme": {
+                "land_use_2024": "raw_data/lafe/e24_res_day_2024-2074.csv",
+                "land_use_2074": "raw_data/lafe/e74_res_day_2024-2074.csv"
+            }
+        }
+    }
+}

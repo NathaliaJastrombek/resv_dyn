@@ -1,0 +1,83 @@
+{
+    "reservoir": {
+        "vol_nom_m3": 185260000,
+        "vol_min_fraction": 0.2738,
+        "vol_mid_fraction": 0.5310,
+        "vol_max_m3": 235990000
+    },
+
+    "demand": {
+        "city_demand_fraction": 0.4,
+        "reference_population": 3952868,
+        "reference_use_rate": {
+            "value": 4.3,
+            "unit": "m3/s"
+        },
+        "ecological_flow": {
+            "value": 13.27,
+            "unit": "m3/s"
+        },
+        "regular_hydropower_flow": {
+            "value": 26.5,
+            "unit": "m3/s"
+        },
+        "minimum_hydropower_flow": {
+            "value": 13.25,
+            "unit": "m3/s"
+        }
+    },
+
+    "extra_outflow": {
+        "start_year": 2000,
+        "end_year": 2001,
+        "flow": {
+            "value": 0,
+            "unit": "m3/s"
+        }
+    },
+
+    "extra_inflow": {
+        "start_year": 2000,
+        "end_year": 2001,
+        "slow_flow": {
+            "value": 0,
+            "unit": "m3/s"
+        },
+        "fast_flow": {
+            "value": 0,
+            "unit": "m3/s"
+        }
+    },
+
+    "operation": {
+        "nominal_outflow_days": 2,
+        "maximum_outflow_days": 1,
+        "emergency_threshold_fraction": 0.95
+    },
+
+    "input_data": {
+        "population": "raw_data/proj_AMVA_1938-2074.csv",
+
+        "scenarios": {
+            "historical": {
+                "land_use_2024": "raw_data/riogrande/r24_res_day_1997-2023.csv",
+                "land_use_2074": "raw_data/riogrande/r74_res_day_1997-2023.csv"
+            },
+
+            "reference": {
+                "land_use_2024": "raw_data/riogrande/r24_res_day_2024-2074.csv",
+                "land_use_2074": "raw_data/riogrande/r74_res_day_2024-2074.csv"
+            },
+
+            "moderate": {
+                "land_use_2024": "raw_data/riogrande/m24_res_day_2024-2074.csv",
+                "land_use_2074": "raw_data/riogrande/m74_res_day_2024-2074.csv"
+            },
+
+            "extreme": {
+                "land_use_2024": "raw_data/riogrande/e24_res_day_2024-2074.csv",
+                "land_use_2074": "raw_data/riogrande/e74_res_day_2024-2074.csv"
+            }
+        }
+    }
+}
